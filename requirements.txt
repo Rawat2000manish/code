@@ -1,0 +1,7 @@
+numpy
+pyserial
+PyQt5
+pyqtgraph
+pandas
+matplotlib
+scipy   
